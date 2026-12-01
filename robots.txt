@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mattylll.github.io/blkent-2026-q4-10-bridging-loan-rates-kent/sitemap.xml
